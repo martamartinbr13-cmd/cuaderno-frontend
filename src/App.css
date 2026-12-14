@@ -1,0 +1,238 @@
+:root {
+  --azul-ceramica: #0C007D;
+  --crema-papel: #FFFDEB;
+  --borde-suave: #D6D3B8;
+  --texto-oscuro: #1C1B22;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--crema-papel);
+  color: var(--texto-oscuro);
+  font-family: 'Georgia', serif;
+  line-height: 1.5;
+  padding: 2rem 1rem;
+}
+
+.contenedor-principal {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.cabecera {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  border-bottom: 2px solid var(--azul-ceramica);
+  padding-bottom: 1.2rem;
+  margin-bottom: 1.8rem;
+}
+
+.cabecera h1 {
+  color: var(--azul-ceramica);
+  font-size: 2rem;
+}
+
+.subtitulo {
+  font-style: italic;
+  color: #4A4858;
+  font-size: 0.95rem;
+}
+
+.form-login {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.sesion-activa {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-family: sans-serif;
+  font-size: 0.9rem;
+}
+
+input, select, textarea {
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--azul-ceramica);
+  background: #FFFFFF;
+  color: var(--texto-oscuro);
+  font-family: sans-serif;
+  font-size: 0.9rem;
+  border-radius: 3px;
+}
+
+.btn-primario {
+  background-color: var(--azul-ceramica);
+  color: var(--crema-papel);
+  border: none;
+  padding: 0.55rem 1rem;
+  font-family: sans-serif;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.btn-primario:hover {
+  opacity: 0.9;
+}
+
+.btn-secundario {
+  background: transparent;
+  color: var(--azul-ceramica);
+  border: 1px solid var(--azul-ceramica);
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.btn-eliminar {
+  background: transparent;
+  color: #9B1C1C;
+  border: 1px solid #9B1C1C;
+  padding: 0.3rem 0.7rem;
+  font-size: 0.8rem;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.btn-eliminar:hover {
+  background: #9B1C1C;
+  color: #FFFFFF;
+}
+
+.alerta-error {
+  background: #FDE8E8;
+  color: #9B1C1C;
+  border: 1px solid #9B1C1C;
+  padding: 0.8rem;
+  margin-bottom: 1.5rem;
+  font-family: sans-serif;
+  font-size: 0.9rem;
+}
+
+.aviso-invitado {
+  border: 1px dashed var(--azul-ceramica);
+  padding: 1rem;
+  margin-bottom: 1.8rem;
+  text-align: center;
+  font-family: sans-serif;
+  font-size: 0.92rem;
+}
+
+.tarjeta-formulario {
+  border: 1px solid var(--azul-ceramica);
+  background: #FFFFFF;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border-radius: 4px;
+}
+
+.tarjeta-formulario h2, .seccion-listado h2 {
+  color: var(--azul-ceramica);
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.grid-formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.fila-numeros {
+  display: flex;
+  gap: 1.5rem;
+  font-family: sans-serif;
+  font-size: 0.9rem;
+}
+
+.fila-numeros input {
+  width: 75px;
+  margin-left: 0.5rem;
+}
+
+.check-relectura {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: sans-serif;
+  font-size: 0.9rem;
+}
+
+.lista-tarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 1.2rem;
+}
+
+.tarjeta-libro {
+  background: #FFFFFF;
+  border: 1px solid var(--borde-suave);
+  border-top: 4px solid var(--azul-ceramica);
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 4px;
+}
+
+.tarjeta-cabecera {
+  display: flex;
+  justify-content: space-between;
+  font-family: sans-serif;
+  font-size: 0.78rem;
+  margin-bottom: 0.6rem;
+}
+
+.etiqueta-genero {
+  background: var(--azul-ceramica);
+  color: var(--crema-papel);
+  padding: 0.15rem 0.5rem;
+  border-radius: 2px;
+  font-weight: bold;
+}
+
+.tarjeta-libro h3 {
+  color: var(--azul-ceramica);
+  font-size: 1.15rem;
+}
+
+.autor {
+  color: #555;
+  font-size: 0.9rem;
+  margin-bottom: 0.8rem;
+}
+
+.cita {
+  font-style: italic;
+  border-left: 2px solid var(--azul-ceramica);
+  padding-left: 0.75rem;
+  margin: 0.6rem 0 1rem;
+  font-size: 0.92rem;
+}
+
+.cita footer {
+  font-style: normal;
+  font-size: 0.8rem;
+  color: #666;
+  margin-top: 0.3rem;
+}
+
+.tarjeta-pie {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #EEE;
+  padding-top: 0.7rem;
+  font-family: sans-serif;
+  font-size: 0.8rem;
+}
